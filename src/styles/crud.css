@@ -1,0 +1,48 @@
+.crud-container {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.crud-container h2 {
+  margin-bottom: 10px;
+}
+
+.crud-container input {
+  padding: 8px;
+  width: 70%;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.crud-container button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.crud-container button:hover {
+  background-color: #15803d;
+}
+
+.crud-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 8px;
+  background: #f8fafc;
+  border-radius: 4px;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
